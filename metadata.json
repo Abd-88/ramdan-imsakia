@@ -1,0 +1,6 @@
+{
+  "name": "Imsakiyah",
+  "description": "Ramadan prayer and fasting schedule (imsakiyah) with city location, astronomical calculations, Hijri and Gregorian calendars, and printable Excel (.xlsx) export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

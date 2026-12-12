@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Imsakiyah</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_excel">Excel Export</string>
+    <string name="nav_settings">Location &amp; Calc</string>
+    <string name="action_save_excel">Save Excel (.xlsx)</string>
+    <string name="action_share_excel">Share / Open</string>
+    <string name="action_use_gps">Use Current GPS</string>
+    <string name="action_choose_city">Change City</string>
+    <string name="action_custom_coords">Custom Coordinates</string>
+    <string name="ramadan_banner_desc">Ramadan twilight arch and lantern illustration</string>
+    <string name="moon_sighting_note">Dates follow the selected Hijri standard and offset; local moon-sighting declarations may vary by ±1 day.</string>
+</resources>
